@@ -1,4 +1,6 @@
 - [Home](home)
 - [Topic Assigned](Topic-assigned)
 - [Explanation](Explanation)
-- [Stuff to avoid](Stuff-to-avoid)
+- Useful Information:
+  - [Stuff to avoid](Stuff-to-avoid)
+  - [Best Practices](Best-practices)

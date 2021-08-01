@@ -2,3 +2,6 @@
 # Welcome to our humble wiki!
 This is the official wiki for this project. You can update this wiki's content and add new pages to make it great and useful.
 
+## Quick start guide
+Press the topic that interests you on the sidebar. I would suggest you to read it in chronological order
+

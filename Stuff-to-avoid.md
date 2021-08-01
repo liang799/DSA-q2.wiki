@@ -1,7 +1,7 @@
 # Stuff avoid when coding
 Will mainly be referencing C++ Primer 5th edition
 
-## Mixing unsigned and singed types
+## Mixing unsigned and signed types
 Expression that mix signed and unsigned values can yield surprising results when the signed value is negative. It is essential to remember that **signed values are automatically converted to unsigned**. 
 ### What is unsigned?
 ```cpp
@@ -18,3 +18,6 @@ As with any other uninitialized variable, what happens when we use an uninitiali
 ```cpp
 int *p3;
 ```
+
+## Using cstrings
+Although C++ supports C-style strings, they should not be used by C++ programs. C-style strings are a surprisingly rich source of bugs and are the root cause of many security problems. They're also harder to use!

@@ -9,5 +9,7 @@ Press the topic that interests you on the sidebar. I would suggest you to read i
 * [Presentation Slides](https://docs.google.com/presentation/d/1VJAfc5MLgw_9Da2TqtMTnclgfCCYI-qh6GI19ojEuoU/edit#slide=id.p)
 * [Group Report](https://docs.google.com/document/d/1nf_r0gE0NYXF8mCVTurptTGGjxzFqCf8iK9oEva5cBY/edit?usp=sharing)
 * [C++ primer](https://sg1lib.org/book/1313328/50b0c1)
-* [C++ primer answewrs](https://github.com/Mooophy/Cpp-Primer)
+* [C++ primer answers](https://github.com/Mooophy/Cpp-Primer)
+* [GeekforGeeks](https://www.geeksforgeeks.org/)
+* [cplusplus](https://www.cplusplus.com/)
 

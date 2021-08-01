@@ -12,6 +12,9 @@ An object that gets *initialized* gets the specified value at the moment it is c
 - Initialization happens when an object is given value when it is created. 
 - Assignment obliterates an object's current values and replaces that values with a **new** one.
 
+## Vector
+Vector is a template, not a type. Types generated from vector must include the element type. For eg, `vector<int`.
+
 
 ## Declaration and definition 
 ### Declaration: makes a name known to program

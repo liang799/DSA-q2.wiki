@@ -1,5 +1,4 @@
 - [Home](home)
 - [Topic Assigned](Topic-assigned)
 - [Explanation](Explanation)
-  -[]()
-- [Stuff to avoid](Stuff to avoid)
+- [Stuff to avoid](Stuff-to-avoid)

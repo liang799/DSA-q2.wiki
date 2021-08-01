@@ -15,7 +15,7 @@ As with any other uninitialized variable, what happens when we use an uninitiali
   
 **There is no way to distinguish a valid address from an invalid one formed from the bits that happen to be in the memory in which the pointer was allocated.**
 ```cpp
-int *p3;
+int *p3; //dangerous! don't even try to do this
 ```
 
 ## Using cstrings

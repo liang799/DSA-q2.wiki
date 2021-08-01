@@ -1,4 +1,4 @@
-# Jargons used in C++
+# Understanding Jargons used in C++
 Referenced from C++ Primer 5th edition
 
 ## Objects

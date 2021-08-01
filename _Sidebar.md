@@ -1,2 +1,2 @@
 - [Home](home)
-- [Topic Assigned](Topic assigned)
+- [Topic Assigned](Topic-assigned)

@@ -1,7 +1,8 @@
 # Jargons used in C++
+Referenced from C++ Primer 5th edition
 
 ## Objects
-C++ programmers tend to be cavalier in the use of the term *object*. Most generally **an object is a region of memory that can contain data and has a type**. 
+C++ programmers tend to be cavalier in the use of the term *object*. Most generally **an object is a region of memory that can contain data and has a type**. So by definition, we will freely use the term *object* regardless of whether the object has built-in or class types, is named or unnamed or can be read or written.
 
 ## Class
 In C++ we use classes to define our own data types. By defining types that mirror concepts in the problems we are trying to solve, we can make our programs easier to write, debug and modify.

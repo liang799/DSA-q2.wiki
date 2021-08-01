@@ -12,3 +12,6 @@ Mainly referencing C++ primer book.
 - Variable names normally are lowercase - `index`, not `Index` or `INDEX`.
 - Like `Sales_item`, classes we define usually begin with an uppercase letter.
 - Identifiers with multiple words should visually distinguish each word, for eg, `student_loan` or `studentLoan`, not `studentloan`
+
+## Define Variable where you first use them
+It is usually a good idea to define the variable/object near the point at which the var/obj is first used. Doing so improves readability by making it easy to find the definition of the variable. More importantly, it is often easier to give the variable a useful initial value when variable is defined close to where it is first used.

@@ -16,16 +16,3 @@ Mainly referencing C++ primer book.
 ## Define Variables where you first use them
 It is usually a good idea to define the variable/object near the point at which the var/obj is first used. Doing so improves readability by making it easy to find the definition of the variable. More importantly, it is often easier to give the variable a useful initial value when variable is defined close to where it is first used.
 
-## Jargons
-### Objects
-C++ programmers tend to be cavalier in the use of the term *object*. Most generally **an object is a region of memory that can contain data and has a type**. 
-### Initialize and assignment
-An object that gets *initialized* gets the specified value at the moment it is created. Note that initialization and assignment are different in C++:
-- Initialization happens when an object is given value when it is created. 
-- Assignment obliterates an object's current values and replaces that values with a **new** one.
-### Declaration and definition 
-#### Declaration: makes a name known to program
-* A variable declaration specifies the types and name of a variable
-#### Definition: Creates the associated entity
-* A variable definition is a declaration. 
-* In addition to specifying the name and type, the definition also allocates storage and may provide the variable with an initial value
